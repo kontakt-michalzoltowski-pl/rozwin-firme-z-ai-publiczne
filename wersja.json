@@ -1,7 +1,7 @@
 {
-  "wersja": "0.5.26",
+  "wersja": "0.5.27",
   "plik": "przewodnik.zip",
-  "sha256": "653c0efcb3746bcdf47b123f77c74d3690c60829b11e40df6d8205d1e9733c83",
+  "sha256": "3bfbeb5f013a88621051e61ccef29fb6ddbf1fcc759b24587624e31666e88e18",
   "data": "2026-12-15",
-  "co_nowego": "Nowe miejsce pobierania wtyczek (repozytorium publiczne)"
+  "co_nowego": "Nowa Poczta 0.4.8: bezpieczniejsze potwierdzanie szkiców"
 }

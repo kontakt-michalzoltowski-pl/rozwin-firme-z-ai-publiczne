@@ -1,7 +1,7 @@
 {
-  "wersja": "0.5.26",
+  "wersja": "0.5.27",
   "plik": "przewodnik-chatgpt.zip",
-  "sha256": "eef4bc0540f52e3317423687f270cbe8dedba961c975eadfab10df0aa055e0fd",
+  "sha256": "663acbcd256c568c6bd1f6133d9b013f294cbf1f07331e42687c6ca74961bd1f",
   "data": "2026-12-15",
-  "co_nowego": "Nowe miejsce pobierania wtyczek (repozytorium publiczne)"
+  "co_nowego": "Nowa Poczta 0.4.8: bezpieczniejsze potwierdzanie szkiców"
 }
