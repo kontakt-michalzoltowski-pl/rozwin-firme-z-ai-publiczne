@@ -1,7 +1,7 @@
 {
-  "wersja": "0.5.24",
+  "wersja": "0.5.25",
   "plik": "przewodnik-chatgpt.zip",
-  "sha256": "26fdfb774bc5b88e4a61d7c4593243facae56d8c1e48e30fc15e88d22caa3ca6",
+  "sha256": "b96a8f760a5ee9839128f935e7733c70d68c1be8865e77b54a40f7900db3ca2e",
   "data": "2026-12-15",
-  "co_nowego": "Konto prywatne: Przewodnik ostrzega raz o danych klientów i robi, o co prosisz, bez odmawiania"
+  "co_nowego": "Nowe miejsce pobierania wtyczek; Przewodnik korzysta tylko z dokumentacji i plików wersji"
 }

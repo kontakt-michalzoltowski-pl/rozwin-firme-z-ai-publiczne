@@ -1,7 +1,7 @@
 {
-  "wersja": "0.5.24",
+  "wersja": "0.5.25",
   "plik": "przewodnik.zip",
-  "sha256": "d0c9d39ad4c3099afe3fdd45fd3fe8d321772eb934ed9353262314d40b85f719",
+  "sha256": "26f30dfde675e22b7299c4bba7b9fd61d021fe5458b5ecd4d22517715d69d5e3",
   "data": "2026-12-15",
-  "co_nowego": "Konto prywatne: Przewodnik ostrzega raz o danych klientów i robi, o co prosisz, bez odmawiania"
+  "co_nowego": "Nowe miejsce pobierania wtyczek; Przewodnik korzysta tylko z dokumentacji i plików wersji"
 }
