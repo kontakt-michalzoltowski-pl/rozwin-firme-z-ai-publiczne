@@ -1,7 +1,7 @@
 {
-  "wersja": "0.5.25",
+  "wersja": "0.5.26",
   "plik": "przewodnik.zip",
-  "sha256": "26f30dfde675e22b7299c4bba7b9fd61d021fe5458b5ecd4d22517715d69d5e3",
+  "sha256": "653c0efcb3746bcdf47b123f77c74d3690c60829b11e40df6d8205d1e9733c83",
   "data": "2026-12-15",
-  "co_nowego": "Nowe miejsce pobierania wtyczek; Przewodnik korzysta tylko z dokumentacji i plików wersji"
+  "co_nowego": "Nowe miejsce pobierania wtyczek (repozytorium publiczne)"
 }

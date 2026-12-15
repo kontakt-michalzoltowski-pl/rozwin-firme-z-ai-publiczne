@@ -1,7 +1,7 @@
 {
-  "wersja": "0.5.25",
+  "wersja": "0.5.26",
   "plik": "przewodnik-chatgpt.zip",
-  "sha256": "b96a8f760a5ee9839128f935e7733c70d68c1be8865e77b54a40f7900db3ca2e",
+  "sha256": "eef4bc0540f52e3317423687f270cbe8dedba961c975eadfab10df0aa055e0fd",
   "data": "2026-12-15",
-  "co_nowego": "Nowe miejsce pobierania wtyczek; Przewodnik korzysta tylko z dokumentacji i plików wersji"
+  "co_nowego": "Nowe miejsce pobierania wtyczek (repozytorium publiczne)"
 }
