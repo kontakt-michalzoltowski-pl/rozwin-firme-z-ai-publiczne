@@ -1,7 +1,7 @@
 {
-  "wersja": "1.1.0",
+  "wersja": "1.1.1",
   "plik": "przewodnik-chatgpt.zip",
-  "sha256": "9e10fda0217798873360b60d7549f44f8a7f95872851d3c9009c48286f96f501",
+  "sha256": "d768789f1d0a89b54aefafb35092bd3c94f1cd78bba33b96e11c78a7dddc116c",
   "data": "2026-12-16",
-  "co_nowego": "Przewodnik prowadzi przez budowę pamięci firmy: „Przewodniku, poznaj firmę”, zbieranie materiałów, pierwszy plik o firmie, wybór miejsca na pliki i włączenie pamięci."
+  "co_nowego": "Na starcie Przewodnik sprawdza tylko, z kim rozmawia, pokazuje, w czym pomaga, i czeka na wybór."
 }

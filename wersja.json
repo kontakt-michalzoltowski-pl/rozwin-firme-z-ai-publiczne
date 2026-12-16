@@ -1,7 +1,7 @@
 {
-  "wersja": "1.1.0",
+  "wersja": "1.1.1",
   "plik": "przewodnik.zip",
-  "sha256": "77e2688707885a684e7a81b27a11c4c46743204a1e2e4e8d336161281dce46ab",
+  "sha256": "83fc50204b2c9a664f4f05b2a7d95b6bfd63c725fa25afdc1a0e100f3d7872c8",
   "data": "2026-12-16",
-  "co_nowego": "Przewodnik prowadzi przez budowę pamięci firmy: „Przewodniku, poznaj firmę”, zbieranie materiałów, pierwszy plik o firmie, wybór miejsca na pliki i włączenie pamięci."
+  "co_nowego": "Na starcie Przewodnik sprawdza tylko, z kim rozmawia, pokazuje, w czym pomaga, i czeka na wybór."
 }
