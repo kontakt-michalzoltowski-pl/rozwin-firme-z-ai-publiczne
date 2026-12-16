@@ -1,7 +1,7 @@
 {
-  "wersja": "1.0.0",
+  "wersja": "1.0.1",
   "plik": "przewodnik.zip",
-  "sha256": "1c42212c62c301b59c229fc46bd45450efe22e492ea329def3ec79aaa5cd2b57",
+  "sha256": "d242384eea2ddca6d7e6315bf3e426bf95c54c1dc7f2e761a553d8305e998263",
   "data": "2026-12-16",
-  "co_nowego": "Wydanie 1.0.0: Poczta do trzech skrzynek z aliasami, spójne instrukcje dla Claude i ChatGPT (beta)."
+  "co_nowego": "Wydanie 1.0.1: w ChatGPT Przewodnik prosi o rozumowanie Średnie lub wyższe (nowy wygląd bez zakładki Work); oznaczenie wersji próbnej (beta)."
 }
