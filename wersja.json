@@ -1,7 +1,7 @@
 {
-  "wersja": "1.0.1",
+  "wersja": "1.1.0",
   "plik": "przewodnik.zip",
-  "sha256": "d242384eea2ddca6d7e6315bf3e426bf95c54c1dc7f2e761a553d8305e998263",
+  "sha256": "77e2688707885a684e7a81b27a11c4c46743204a1e2e4e8d336161281dce46ab",
   "data": "2026-12-16",
-  "co_nowego": "Wydanie 1.0.1: w ChatGPT Przewodnik prosi o rozumowanie Średnie lub wyższe (nowy wygląd bez zakładki Work); oznaczenie wersji próbnej (beta)."
+  "co_nowego": "Przewodnik prowadzi przez budowę pamięci firmy: „Przewodniku, poznaj firmę”, zbieranie materiałów, pierwszy plik o firmie, wybór miejsca na pliki i włączenie pamięci."
 }
