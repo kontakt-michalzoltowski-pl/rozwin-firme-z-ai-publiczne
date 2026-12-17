@@ -1,7 +1,7 @@
 {
-  "wersja": "1.1.1",
+  "wersja": "1.1.2",
   "plik": "przewodnik-chatgpt.zip",
-  "sha256": "d768789f1d0a89b54aefafb35092bd3c94f1cd78bba33b96e11c78a7dddc116c",
-  "data": "2026-12-16",
-  "co_nowego": "Na starcie Przewodnik sprawdza tylko, z kim rozmawia, pokazuje, w czym pomaga, i czeka na wybór."
+  "sha256": "664c5ed1835d457e5b7064be0a1cf566125ce57aaa18a7c60340cce059502bde",
+  "data": "2026-12-17",
+  "co_nowego": "Przewodnik najpierw sprawdza, co jest podłączone, i pyta, gdzie firma trzyma pliki. Potem pyta, co gdzie trzymacie, i sam zgrywa materiały. W ChatGPT podaje polskie nazwy przycisków."
 }
